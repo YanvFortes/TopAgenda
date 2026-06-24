@@ -1,0 +1,49 @@
+﻿<h2>Relatório de Agendamentos</h2>
+
+<h3>Resumo do Período</h3>
+<table class="table">
+    <tr>
+        <th>Total de Agendamentos</th>
+        <th>Finalizados</th>
+        <th>Cancelados</th>
+        <th>Não Compareceram</th>
+        <th>Pendentes/Confirmados</th>
+    </tr>
+    {{resumo}}
+</table>
+
+<h3>Serviços Mais Realizados</h3>
+<table class="table">
+    <tr>
+        <th>Serviço</th>
+        <th>Quantidade</th>
+    </tr>
+    {{rowsServicos}}
+</table>
+
+<h3>Funcionários que Mais Trabalharam</h3>
+<table class="table">
+    <tr>
+        <th>Funcionário</th>
+        <th>Atendimentos</th>
+    </tr>
+    {{rowsFuncionarios}}
+</table>
+
+<h3>Clientes que Mais Compareceram</h3>
+<table class="table">
+    <tr>
+        <th>Cliente</th>
+        <th>Visitas</th>
+    </tr>
+    {{rowsClientesFrequentes}}
+</table>
+
+<h3>Clientes que Mais Cancelaram</h3>
+<table class="table">
+    <tr>
+        <th>Cliente</th>
+        <th>Cancelamentos</th>
+    </tr>
+    {{rowsClientesCancelamentos}}
+</table>
